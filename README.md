@@ -2,6 +2,10 @@
 
 # Laravel Go US Privacy Minors
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-us-privacy-minors?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-us-privacy-minors/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-us-privacy-minors/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-us-privacy-minors/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-us-privacy-minors?style=flat-square)](LICENSE.md)
+
 Minors under the US state privacy laws for [Laravel for Go](https://go.laravel.com): keep the age from age checks that expire (never the document or birth date), no targeted advertising or sale of a known minor's data (under the state's minor age, 13 to 18) without consent (from the minor at 13 or over, from a verified parent or guardian under 13, COPPA), never under 18 in Maryland, optionally treat users with no age result as under 13, and guard routes with `EnsureVerifiedAdult`. The minor age and rule of each state come from [laravel-go-us-privacy](https://github.com/jeffersongoncalves/laravel-go-us-privacy).
 
 Go port of [jeffersongoncalves/laravel-us-privacy-minors](https://github.com/jeffersongoncalves/laravel-us-privacy-minors).
